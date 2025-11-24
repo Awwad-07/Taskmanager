@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header>
+            <h1>Task Manager</h1>
+            <p class="subtitle">Add tasks, mark them done, stay organised.</p>
+        </header>
+
+        <main>
+            <!-- Input -->
+            <section class="card">
+                <h2>Add a Task</h2>
+                <div class="task-input">
+                    <input id="task-input" type="text" placeholder="What do you need to do?">
+                    <button id="add-task-btn">Add</button>
+                </div>
+            </section>
+
+            <!-- List + Filters -->
+            <section class="card">
+                <div class="list-header">
+                    <h2>Your Tasks</h2>
+                    <div class="filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="active">Active</button>
+                        <button class="filter-btn" data-filter="done">Done</button>
+                    </div>
+                </div>
+
+                <ul id="task-list"></ul>
+
+                <div class="list-footer">
+                    <span id="task-count">0 tasks</span>
+                    <button id="clear-done-btn" class="secondary">Clear completed</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
